@@ -1,0 +1,41 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.egg-info/
+*.log
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# IDE configs
+.vscode/
+.idea/
+
+# Data & generated files
+records/*.wav
+records/*.pdf
+records/*.db
+records/*.csv
+records/*.pkl
+records/*.key
+records/*.mp3
+recordings/
+*.wav
+
+# Model checkpoints
+*.h5
+*.pt
+*.onnx
+*.joblib
+*.sav
+*.pkl
+
+# Reports
+*.pdf
+
+# Streamlit cache
+.streamlit/
