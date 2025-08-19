@@ -1,0 +1,2 @@
+session_id,blink_count,avg_EAR,voice_duration,voice_energy,voice_pitch,health_status,risk_level,voice_file
+1755428718,6,0.2056780941196197,7.509333333333333,0.009664293367323813,1195.5788352272727,⚠ Low Energy Voice → Possible Depression/Anxiety | ⚠ High Pitch → Possible Stress,🟡 Yellow,records/voice_1755428718.wav
